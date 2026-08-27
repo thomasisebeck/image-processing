@@ -1,0 +1,4 @@
+opencv-python
+opencv-stubs
+matplotlib
+opencv-contrib-python
